@@ -1,8 +1,6 @@
-# Contoh ERP Percetakan
+# ERP Percetakan
 
 Aplikasi operasional untuk usaha perlengkapan pernikahan: undangan, hantaran, dan pokok telur.
-
-> Repo portofolio. Nama usaha "Contoh" dan logonya fiktif. Pelanggan, kontak, vendor, dan transaksi di dalamnya fiktif.
 
 ![Dashboard](docs/images/dashboard.png)
 
